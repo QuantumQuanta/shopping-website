@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import ProductSkeleton from "../components/ProductSkeleton";
 import { useSelector } from "react-redux";
-import CartProduct from "../components/cartProduct";
+import CartProduct from "../components/CartProduct";
 import GrandTotal from "../components/GrandTotal";
 
 function Cart() {
