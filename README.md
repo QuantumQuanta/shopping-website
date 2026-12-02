@@ -6,8 +6,6 @@ Live Demo: https://shopping-website-jjrk3wma8-quantas-projects-93a06c3d.vercel.a
 
 GitHub Repository: https://github.com/QuantumQuanta/shopping-website
 
-Screenshots:
-
 ## ✨ Features
 
 - **Modern UI:** Clean and user-friendly shopping interface.
