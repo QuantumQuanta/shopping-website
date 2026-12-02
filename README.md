@@ -1,8 +1,11 @@
 # 🛍️ Shopping Website
 
 A modern, responsive shopping website built with **React and Vite**, featuring a clean user interface, product showcases, smooth animations, and intuitive navigation.
-Live Demo: https: //shopping-website-jjrk3wma8-quantas-projects-93a06c3d.vercel.app/
+
+Live Demo: https://shopping-website-jjrk3wma8-quantas-projects-93a06c3d.vercel.app/
+
 GitHub Repository: https://github.com/QuantumQuanta/shopping-website
+
 Screenshots:
 
 ## ✨ Features
